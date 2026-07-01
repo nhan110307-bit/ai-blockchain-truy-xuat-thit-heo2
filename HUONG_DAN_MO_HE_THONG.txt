@@ -1,0 +1,7 @@
+CACH MO HE THONG
+
+1. Bam doi vao file: MO_HE_THONG.bat
+2. Cho cua so mau den cai thu vien va chay he thong.
+3. Neu trinh duyet khong tu mo, mo Chrome va vao: http://localhost:8501
+
+Luu y: Khi he thong dang chay, dung tat cua so mau den.
